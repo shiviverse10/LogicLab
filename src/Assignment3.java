@@ -255,14 +255,30 @@ public class Assignment3 {
 
         //Take integer inputs till the user enters 0 and print the largest number from all
 
-        System.out.println("Enter a number : ");
-        int n = input.nextInt();
-        int max = 1;
-        while(n != 0){
+//        int n = input.nextInt();
+//        int max = n;
+//        while(n != 0){
+//          if(n > max){
+//              max = n;
+//          }
+//          n = input.nextInt();
+//
+//        }
+//        System.out.println(max);
 
-        }
+
+        // Addition of two numbers :)
+
+//        System.out.println("Enter num1 : ");
+//        int num1 = input.nextInt();
+//        System.out.println("Enter num 2 : ");
+//        int num2 = input.nextInt();
+//
+//        System.out.println("Addition of two numbers =  " + ( num1 + num2));
 
 
+
+       // Factorial program in java :
 
 
     }
