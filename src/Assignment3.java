@@ -279,6 +279,28 @@ public class Assignment3 {
 
 
        // Factorial program in java :
+        System.out.println("Enter any value : ");
+        int i = input.nextInt();
+        int fact = 1;
+        while(i > 0){
+            fact = fact * i;
+            i--;
+        }
+        System.out.println(fact);
+
+        // Calculate Electricity Bill :
+
+        System.out.println("Enter unit : ");
+        double unit = input.nextDouble();
+        System.out.println("Enter rate : ");
+        double rate = input.nextDouble();
+
+        double bill = unit * rate;
+        System.out.println("Total Electricity Bill = " + bill);
+
+
+          // Calculate Average Of N Numbers :
+
 
 
     }
