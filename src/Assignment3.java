@@ -279,27 +279,169 @@ public class Assignment3 {
 
 
        // Factorial program in java :
-        System.out.println("Enter any value : ");
-        int i = input.nextInt();
-        int fact = 1;
-        while(i > 0){
-            fact = fact * i;
-            i--;
-        }
-        System.out.println(fact);
+//        System.out.println("Enter any value : ");
+//        int i = input.nextInt();
+//        int fact = 1;
+//        while(i > 0){
+//            fact = fact * i;
+//            i--;
+//        }
+//        System.out.println(fact);
 
         // Calculate Electricity Bill :
-
-        System.out.println("Enter unit : ");
-        double unit = input.nextDouble();
-        System.out.println("Enter rate : ");
-        double rate = input.nextDouble();
-
-        double bill = unit * rate;
-        System.out.println("Total Electricity Bill = " + bill);
+//
+//        System.out.println("Enter unit : ");
+//        double unit = input.nextDouble();
+//        System.out.println("Enter rate : ");
+//        double rate = input.nextDouble();
+//
+//        double bill = unit * rate;
+//        System.out.println("Total Electricity Bill = " + bill);
 
 
           // Calculate Average Of N Numbers :
+//             System.out.println("Enter total number of values : ");
+//             int n = input.nextInt();  // total number of values
+//             int sum = 0;              // total sum
+//             int i = 1;
+//
+//             while(i<=n){
+//                 System.out.println("Enter number " + i + ":");
+//                 int num = input.nextInt();
+//                 sum = sum + num;
+//                 i++;
+//             }
+//                 System.out.println("Sum = " + sum);
+//
+//                 double average = (double)sum / n;
+//                 System.out.println("Average = " + average);
+
+
+        // Calculate discount of product :
+
+//        System.out.println("Enter original price: ");
+//        double OP = input.nextDouble();
+//
+//        System.out.println("Enter discount percentage: ");
+//        double DP = input.nextDouble();
+//
+//        double amount = (OP * DP) / 100;
+//        double FP = OP - amount;
+//
+//        System.out.println("Discount Amount = " + amount);
+//        System.out.println("Final Price = " + FP);
+
+
+        // Calculate distance between two points :
+
+//        System.out.println("Enter value of x1 : ");
+//        int x1 = input.nextInt();
+//        System.out.println("Enter value of x2 : ");
+//        int x2 = input.nextInt();
+//
+//        System.out.println("Enter value of y1 : ");
+//        int y1 = input.nextInt();
+//        System.out.println("Enter value of y2 : ");
+//        int y2 = input.nextInt();
+//
+//        int diffX = x1 - x2;
+//        int diffY = y1 - y2;
+//
+//        int sx = diffX * diffX;
+//        int sy = diffY * diffY;
+//
+//        int number = sx + sy;
+//        double distance = Math.sqrt(number);
+//        System.out.println("Distance = " + distance);
+
+
+        // Calculate Commission percentage :
+
+//        System.out.println("Enter CE : ");
+//        double CE = input.nextDouble();
+//        System.out.println("Enter total SA : ");
+//        double SA = input.nextDouble();
+//
+//        double CP = CE/SA*100;
+//        System.out.println("Commission Percentage = " + CP);
+
+
+        // Power in Java :
+//        System.out.println("Enter base: ");
+//        int base = input.nextInt();
+//
+//        System.out.println("Enter power : ");
+//        int power = input.nextInt();
+//
+//        double result = Math.pow(base, power);
+//        System.out.println("Result = " + result);
+
+
+
+        //          OR (using while loop)
+
+//        int base = input.nextInt();
+//        int power = input.nextInt();
+//
+//        int result = 1;
+//        int i = 1;
+//
+//        while(i <= power){
+//            result = result * base;
+//            i++;
+//        }
+//
+//        System.out.println(result);
+
+
+        // Calculate the depreciation :
+
+//        System.out.println("Enter P : ");   // P = initial value
+//        int P = input.nextInt();
+//        System.out.println("Enter R : ");
+//        double R = input.nextDouble();           // Annual depreciation rate(%)
+//        System.out.println("Enter year : ");
+//        double year = input.nextDouble();
+//
+//        double V = P * Math.pow(1-R/100, year);
+//        System.out.println("Final value of depreciation : " + V);
+
+
+
+        // Calculate Batting average :
+
+//        System.out.println("Enter total runs : ");
+//        double runs = input.nextDouble();
+//        System.out.println("Number of TO : ");
+//        double TO = input.nextDouble();
+//
+//        if(TO > 0){
+//            double BA = runs / TO;
+//            System.out.println("Batting Average : " + BA);
+//        } else {
+//            System.out.println("Batting average cannot be calculated");
+//        }
+
+
+        // Calculate CGPA Java program :
+
+        System.out.println("Enter n : "); // total number of subjects
+        int n = input.nextInt();
+        double sum = 0;
+
+        for(int i = 1; i <= n; i++) {
+            double grade = input.nextDouble();
+
+            // Add grade to sum
+            sum = grade + sum;
+        }
+
+        double cgpa = sum / n;
+        System.out.println(cgpa);
+
+
+
+
 
 
 
