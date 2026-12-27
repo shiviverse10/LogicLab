@@ -66,7 +66,7 @@
 ////
 ////        // this line will execute if none of the return stmt above have executed
 ////        // hence the target not found
-////        return Integer.MAX_VALUE; // bcs -1 may be present in the array >>
+////        return Integer.MAX_VALUE; // bcs -1 may be the item in the array >>
 //
 //
 //        // search the target and return the true and false :)
@@ -103,6 +103,11 @@
 //}
 
 
+
+// String - You can imagine it as like an array of characters.
+// arr.length use for array datatype.
+// So, (.length) is just a simple function.
+
 //   Some questions of LinearSearch :   Q1 - Search in String :)
 
 
@@ -114,7 +119,7 @@
                 System.out.println(search(name, target));
 
             }
-            static boolean search(String str, char target){      // Why arr.length() have brackets >> bcs this is a variable and str.length() have brackets >> bcs this is a function in string class :)
+            static boolean search(String str, char target){      // Why arr.length not having the brackets >> bcs this is a variable and str.length() have brackets >> bcs this is a function in string class :)
                 if(str.length() == 0){
                     return false;
                 }
