@@ -56,7 +56,7 @@ public class SearchIn2DArr {
         System.out.println(ans);
     }
     static int max(int[][] arr){
-        int max = Integer.MIN_VALUE;
+        int max = Integer.MIN_VALUE; // Basically integer is a class and it contains a minimum value
         for(int row = 0; row < arr.length; row++) {
             for(int col = 0; col < arr[row].length; col++){
                 if(arr[row][col] > max){
